@@ -11,7 +11,7 @@ ART_NAME="myapp-$VERSION.tar.gz"
 
 # 1. ВПИШИТЕ команду упаковки каталога myapp в архив $ART_NAME
 #    (вы делали это в задании 6):
-tar -czf $ART_NAME -C ../task06-build-app/myapp .
+tar -czf "$ART_NAME" -C myapp .
 
 # 2. Загружаем и запоминаем HTTP-код ответа
 CODE=$(curl -s -u "admin:$PASSWORD" -o /dev/null -w "%{http_code}" \
