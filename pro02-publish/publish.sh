@@ -4,7 +4,7 @@
 set -euo pipefail
 
 VERSION="${1:?Использование: ./publish.sh <версия>}"
-PASSWORD="Timur2004"   # ВПИШИТЕ пароль
+PASSWORD="${ART_PASSWORD:?Задайте переменную ART_PASSWORD}"
 REPO="myapp-local"
 ART_URL="http://localhost:8081/artifactory"
 ART_NAME="myapp-$VERSION.tar.gz"
